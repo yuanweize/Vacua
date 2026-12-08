@@ -33,24 +33,27 @@
 		67A9034BDC8C5EC29A959E54 /* StorageNodeInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E1322C504E15CA6BEE1973B /* StorageNodeInspector.swift */; };
 		D44E2823E60858E1A38E1B0E /* TreemapLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4CC3C2A483D5478AA33F4DE /* TreemapLayout.swift */; };
 		5035D56CB3995095BA9A321A /* TreemapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95665D1059E547680E2976C /* TreemapView.swift */; };
-		D5C3BF4A34B6513C9EFDFC2E /* AppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2CD225EB0E545CA502C7EB /* AppModelTests.swift */; };
-		D99CD67DC7C75CCE86C74EF2 /* TreemapLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F541C7B4045B2B9A2D39AD /* TreemapLayoutTests.swift */; };
-		82DF5095E8D65AB9A8A6BD38 /* VacuaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DB12AD16F2B5B51A7DCE863 /* VacuaUITests.swift */; };
-		126BEC822FDA5320B993DF7D /* VacuaClient in Frameworks */ = {isa = PBXBuildFile; productRef = EFD30881EFE95F34B05836E1 /* VacuaClient */; };
-		411B3E7E00B7553F9FF2BAB9 /* VacuaClient in Frameworks */ = {isa = PBXBuildFile; productRef = 220B2073E0AD5399B87A1A3B /* VacuaClient */; };
+		D5C3BF4A34B6513C9EFDFC2E /* StorageRescueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2CD225EB0E545CA502C7EB /* StorageRescueView.swift */; };
+		D99CD67DC7C75CCE86C74EF2 /* AskVacuaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08F541C7B4045B2B9A2D39AD /* AskVacuaView.swift */; };
+		82DF5095E8D65AB9A8A6BD38 /* DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DB12AD16F2B5B51A7DCE863 /* DiagnosticsView.swift */; };
+		411B3E7E00B7553F9FF2BAB9 /* AppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 126BEC822FDA5320B993DF7D /* AppModelTests.swift */; };
+		A4E2C3AA8C255F15A5091E53 /* TreemapLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F59801A07C5A91B2DFD839 /* TreemapLayoutTests.swift */; };
+		CA26EC433D4150DA805A926F /* VacuaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B265CB9B2CD95FDDB7ABB2BF /* VacuaUITests.swift */; };
+		A0F85012AC0E5869B2E28B0C /* VacuaClient in Frameworks */ = {isa = PBXBuildFile; productRef = EFD30881EFE95F34B05836E1 /* VacuaClient */; };
+		F6B967D3570C599CB0D8A591 /* VacuaClient in Frameworks */ = {isa = PBXBuildFile; productRef = 220B2073E0AD5399B87A1A3B /* VacuaClient */; };
 		F6C0D2F107B75B4E949DA196 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E326A438F23C56AA9CF167D9 /* Assets.xcassets */; };
 		5708B83EE8915ECA90CF72D0 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 06105B9031865DEC8BB4ADBC /* Localizable.xcstrings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		D3F59801A07C5A91B2DFD839 /* PBXContainerItemProxy */ = {
+		D931E77760F254108DFF39B5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 1BEF87C75F3D5414B36748FA /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 4D87EAC90B4755D8812D31C5;
 			remoteInfo = Vacua;
 		};
-		A4E2C3AA8C255F15A5091E53 /* PBXContainerItemProxy */ = {
+		B0C95ED0BE71540883E1A0AD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 1BEF87C75F3D5414B36748FA /* Project object */;
 			proxyType = 1;
@@ -60,15 +63,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXTargetDependency section */
-		B265CB9B2CD95FDDB7ABB2BF /* PBXTargetDependency */ = {
+		C5D6C2CB2D5E5BBB9B0E2011 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 4D87EAC90B4755D8812D31C5 /* Vacua */;
-			targetProxy = D3F59801A07C5A91B2DFD839 /* PBXContainerItemProxy */;
+			targetProxy = D931E77760F254108DFF39B5 /* PBXContainerItemProxy */;
 		};
-		CA26EC433D4150DA805A926F /* PBXTargetDependency */ = {
+		77DCAAD2F57E53BEBB2719A2 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 4D87EAC90B4755D8812D31C5 /* Vacua */;
-			targetProxy = A4E2C3AA8C255F15A5091E53 /* PBXContainerItemProxy */;
+			targetProxy = B0C95ED0BE71540883E1A0AD /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -105,9 +108,12 @@
 		7E1322C504E15CA6BEE1973B /* StorageNodeInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vacua/Features/StorageMap/StorageNodeInspector.swift"; sourceTree = "<group>"; };
 		C4CC3C2A483D5478AA33F4DE /* TreemapLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vacua/Features/StorageMap/TreemapLayout.swift"; sourceTree = "<group>"; };
 		C95665D1059E547680E2976C /* TreemapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vacua/Features/StorageMap/TreemapView.swift"; sourceTree = "<group>"; };
-		CD2CD225EB0E545CA502C7EB /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VacuaTests/AppModelTests.swift"; sourceTree = "<group>"; };
-		08F541C7B4045B2B9A2D39AD /* TreemapLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VacuaTests/TreemapLayoutTests.swift"; sourceTree = "<group>"; };
-		1DB12AD16F2B5B51A7DCE863 /* VacuaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VacuaUITests/VacuaUITests.swift"; sourceTree = "<group>"; };
+		CD2CD225EB0E545CA502C7EB /* StorageRescueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vacua/Features/StorageRescue/StorageRescueView.swift"; sourceTree = "<group>"; };
+		08F541C7B4045B2B9A2D39AD /* AskVacuaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vacua/Features/AskVacua/AskVacuaView.swift"; sourceTree = "<group>"; };
+		1DB12AD16F2B5B51A7DCE863 /* DiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vacua/Features/Diagnostics/DiagnosticsView.swift"; sourceTree = "<group>"; };
+		126BEC822FDA5320B993DF7D /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VacuaTests/AppModelTests.swift"; sourceTree = "<group>"; };
+		D3F59801A07C5A91B2DFD839 /* TreemapLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VacuaTests/TreemapLayoutTests.swift"; sourceTree = "<group>"; };
+		B265CB9B2CD95FDDB7ABB2BF /* VacuaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VacuaUITests/VacuaUITests.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -115,7 +121,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				126BEC822FDA5320B993DF7D /* VacuaClient in Frameworks */,
+				A0F85012AC0E5869B2E28B0C /* VacuaClient in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -123,7 +129,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				411B3E7E00B7553F9FF2BAB9 /* VacuaClient in Frameworks */,
+				F6B967D3570C599CB0D8A591 /* VacuaClient in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -189,6 +195,9 @@
 				7E1322C504E15CA6BEE1973B /* StorageNodeInspector.swift */,
 				C4CC3C2A483D5478AA33F4DE /* TreemapLayout.swift */,
 				C95665D1059E547680E2976C /* TreemapView.swift */,
+				CD2CD225EB0E545CA502C7EB /* StorageRescueView.swift */,
+				08F541C7B4045B2B9A2D39AD /* AskVacuaView.swift */,
+				1DB12AD16F2B5B51A7DCE863 /* DiagnosticsView.swift */,
 			);
 			name = Vacua;
 			sourceTree = "<group>";
@@ -196,8 +205,8 @@
 		54F6DF16912150D3BF8DF9FF /* VacuaTests */ = {
 			isa = PBXGroup;
 			children = (
-				CD2CD225EB0E545CA502C7EB /* AppModelTests.swift */,
-				08F541C7B4045B2B9A2D39AD /* TreemapLayoutTests.swift */,
+				126BEC822FDA5320B993DF7D /* AppModelTests.swift */,
+				D3F59801A07C5A91B2DFD839 /* TreemapLayoutTests.swift */,
 			);
 			name = VacuaTests;
 			sourceTree = "<group>";
@@ -205,7 +214,7 @@
 		D909E10F8D8C597F885B4138 /* VacuaUITests */ = {
 			isa = PBXGroup;
 			children = (
-				1DB12AD16F2B5B51A7DCE863 /* VacuaUITests.swift */,
+				B265CB9B2CD95FDDB7ABB2BF /* VacuaUITests.swift */,
 			);
 			name = VacuaUITests;
 			sourceTree = "<group>";
@@ -244,7 +253,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				B265CB9B2CD95FDDB7ABB2BF /* PBXTargetDependency */,
+				C5D6C2CB2D5E5BBB9B0E2011 /* PBXTargetDependency */,
 			);
 			name = VacuaTests;
 			packageProductDependencies = (
@@ -265,7 +274,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				CA26EC433D4150DA805A926F /* PBXTargetDependency */,
+				77DCAAD2F57E53BEBB2719A2 /* PBXTargetDependency */,
 			);
 			name = VacuaUITests;
 			productName = VacuaUITests;
@@ -374,6 +383,9 @@
 				67A9034BDC8C5EC29A959E54 /* StorageNodeInspector.swift in Sources */,
 				D44E2823E60858E1A38E1B0E /* TreemapLayout.swift in Sources */,
 				5035D56CB3995095BA9A321A /* TreemapView.swift in Sources */,
+				D5C3BF4A34B6513C9EFDFC2E /* StorageRescueView.swift in Sources */,
+				D99CD67DC7C75CCE86C74EF2 /* AskVacuaView.swift in Sources */,
+				82DF5095E8D65AB9A8A6BD38 /* DiagnosticsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -381,8 +393,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D5C3BF4A34B6513C9EFDFC2E /* AppModelTests.swift in Sources */,
-				D99CD67DC7C75CCE86C74EF2 /* TreemapLayoutTests.swift in Sources */,
+				411B3E7E00B7553F9FF2BAB9 /* AppModelTests.swift in Sources */,
+				A4E2C3AA8C255F15A5091E53 /* TreemapLayoutTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -390,7 +402,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				82DF5095E8D65AB9A8A6BD38 /* VacuaUITests.swift in Sources */,
+				CA26EC433D4150DA805A926F /* VacuaUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -461,7 +473,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.8.0;
+				MARKETING_VERSION = 0.9.0;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.yuanweize.vacua;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -483,7 +495,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.8.0;
+				MARKETING_VERSION = 0.9.0;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.yuanweize.vacua;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -498,7 +510,7 @@
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 0.8.0;
+				MARKETING_VERSION = 0.9.0;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.yuanweize.vacua.VacuaTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -514,7 +526,7 @@
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 0.8.0;
+				MARKETING_VERSION = 0.9.0;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.yuanweize.vacua.VacuaTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -529,7 +541,7 @@
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 0.8.0;
+				MARKETING_VERSION = 0.9.0;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.yuanweize.vacua.VacuaUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -544,7 +556,7 @@
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 0.8.0;
+				MARKETING_VERSION = 0.9.0;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.yuanweize.vacua.VacuaUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
